@@ -1,0 +1,17 @@
+
+# Firebase configuration
+google-services.json
+**/google-services.json
+
+# Android build files
+.gradle/
+**/build/
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+
+# Environment secrets
+.env
+.env.*

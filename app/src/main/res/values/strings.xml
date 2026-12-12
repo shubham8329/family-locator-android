@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Family Locator</string>
+    <string name="app_subtitle">Real-time emergency &amp; safety locator</string>
+
+    <string name="label_protection_service">PROTECTION STATUS</string>
+    <string name="status_service_active">Protection Service: ACTIVE</string>
+    <string name="status_service_inactive">Protection Service: INACTIVE</string>
+
+    <string name="btn_start_protection">Start Protection Service</string>
+    <string name="btn_stop_protection">Stop Protection Service</string>
+    <string name="btn_grant_all_permissions">Grant Missing Permissions</string>
+
+    <string name="label_required_permissions">REQUIRED PERMISSIONS</string>
+    <string name="desc_required_permissions">Family Locator requires these permissions to provide 24/7 safety monitoring and emergency sync.</string>
+
+    <string name="perm_fine_location">Precise Location</string>
+    <string name="perm_background_location">Background Location (All the time)</string>
+    <string name="perm_phone_state">Phone State (Missed Call Detection)</string>
+    <string name="perm_notifications">Notifications (Foreground Service)</string>
+
+    <string name="badge_granted">%1$s: Granted</string>
+    <string name="badge_missing">%1$s: Missing</string>
+
+    <!-- Dialog Strings -->
+    <string name="permission_fine_location_title">Location Access Required</string>
+    <string name="permission_fine_location_rationale">Family Locator requires precise location access to track and share your location with your family members during emergencies. Without this, the protection service cannot run.</string>
+
+    <string name="dialog_background_location_title">Continuous Family Safety</string>
+    <string name="dialog_background_location_message">To ensure your family can locate you during emergencies even when the app is closed or your phone screen is locked, Family Locator requires location access "Allow all the time".\n\nOn the next screen, please select "Allow all the time" (or select "Change in Settings").</string>
+
+    <string name="permission_background_denied_title">Background Location Missing</string>
+    <string name="permission_background_denied_message">Background location was not enabled. Your location will only be shared when the app is actively open on your screen. You can enable "Allow all the time" anytime in App Settings.</string>
+
+    <string name="background_location_skipped_title">Limited Protection Active</string>
+    <string name="background_location_skipped_message">Because background location was skipped, location tracking will only function while the app is actively on screen.</string>
+
+    <string name="permission_phone_state_title">Phone State Access</string>
+    <string name="permission_phone_state_warning">Phone state permission was not granted. The automatic emergency trigger on repeated missed calls will be unavailable.</string>
+
+    <string name="permission_notification_title">Notification Access</string>
+    <string name="permission_notification_warning">Notification permission was not granted. Android may hide the active protection service notification from the notification drawer.</string>
+
+    <string name="permission_enable_in_settings_prompt">This permission was denied. Open Settings and enable it under Permissions.</string>
+
+    <string name="btn_try_again">Grant Permission</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_not_now">Not Now</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="service_started_toast">Family Protection service started</string>
+    <string name="service_stopped_toast">Family Protection service stopped</string>
+    <string name="all_permissions_granted_toast">All permissions granted. Protection active.</string>
+</resources>

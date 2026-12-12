@@ -1,0 +1,29 @@
+# Firebase configuration
+**/google-services.json
+
+# Android build files
+.gradle/
+**/build/
+local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Signing credentials
+*.jks
+*.keystore
+
+# Environment secrets
+.env
+.env.*
+
+# Local backup files
+*.backup
+activity_main_before_text_fix.xml
+activity_main_with_large_labels.xml
+backup_before_neon/
+
+# Additional backup protection
+**/*backup*
+**/*_before_*

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#080B0D</color>
+    <color name="surface">#12191A</color>
+    <color name="surface_elevated">#192323</color>
+    <color name="neon_green">#39FF88</color>
+    <color name="electric_cyan">#00E5FF</color>
+    <color name="text_primary">#F1F7F5</color>
+    <color name="text_secondary">#9AAFA6</color>
+    <color name="border_subtle">#293936</color>
+    <color name="status_active">#39FF88</color>
+    <color name="status_inactive">#FF5D68</color>
+    <color name="primary">#39FF88</color>
+    <color name="primary_dark">#123D2A</color>
+    <color name="accent">#00E5FF</color>
+</resources>
